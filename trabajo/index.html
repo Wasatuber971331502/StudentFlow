@@ -1,0 +1,2202 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark" data-variant="colorida">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudentFlow 2.0 — Plataforma Académica Inteligente & Dashboard Premium</title>
+  <meta name="description" content="StudentFlow 2.0 es la plataforma de productividad académica inteligente y moderna para estudiantes. Horario, tareas, exámenes, calificaciones, música de estudio, IA integrada y descansos inteligentes.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Main Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark-premium.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/games.css">
+  <link rel="stylesheet" href="css/ai-study.css">
+</head>
+
+<body>
+
+  <!-- Background Animated Decorative Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="decor-blob blob-1"></div>
+    <div class="decor-blob blob-2"></div>
+    <div class="decor-blob blob-3"></div>
+  </div>
+
+  <!-- Celebration Confetti Canvas (Triggered on milestones) -->
+  <canvas id="celebrationCanvas"></canvas>
+
+  <!-- ======================================================================
+       PORTADA ULTRA PREMIUM (STUDENTFLOW 2.0 LANDING VIEW)
+       ====================================================================== -->
+  <div class="landing-wrapper" id="landingView">
+    <!-- Ambient glow decorative blobs -->
+    <div class="landing-blobs" aria-hidden="true">
+      <div class="landing-blob blob-a"></div>
+      <div class="landing-blob blob-b"></div>
+      <div class="landing-blob blob-c"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="landing-nav" aria-label="Navegación de la portada">
+      <a href="#landing-inicio" class="landing-nav-brand">
+        <div class="landing-nav-logo">✨</div>
+        <span class="landing-nav-title">StudentFlow <span class="landing-nav-badge">2.0</span></span>
+      </a>
+
+      <ul class="landing-nav-links">
+        <li><a href="#landing-inicio" class="landing-nav-link">Inicio</a></li>
+        <li><a href="#landing-funcionalidades" class="landing-nav-link">Funcionalidades</a></li>
+        <li><a href="#landing-ai" class="landing-nav-link">StudentFlow AI</a></li>
+        <li><a href="#landing-productividad" class="landing-nav-link">Productividad</a></li>
+        <li><a href="#landing-acerca" class="landing-nav-link">Acerca de</a></li>
+      </ul>
+
+      <div class="landing-nav-actions">
+        <button type="button" class="btn-hero-primary js-enter-app" aria-label="Entrar a StudentFlow">
+          <span>Entrar al Dashboard</span>
+          <span>→</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="landing-hero" id="landing-inicio">
+      <div class="hero-content">
+        <div class="hero-pill-badge">
+          <span>🚀</span>
+          <span>STUDENTFLOW 2.0 • PRODUCTIVIDAD ACADÉMICA INTELIGENTE</span>
+        </div>
+
+        <h1 class="hero-title">
+          Tu futuro no se organiza solo.<br>
+          <span class="hero-title-highlight">StudentFlow sí.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Organiza tus estudios, domina tu tiempo y alcanza tus metas con un espacio inteligente diseñado para estudiantes de alto rendimiento.
+        </p>
+
+        <div class="hero-cta-group">
+          <button type="button" class="btn-hero-primary js-enter-app" id="heroStartBtn">
+            <span>Comenzar ahora</span>
+            <span>⚡</span>
+          </button>
+          <a href="#landing-funcionalidades" class="btn-hero-secondary">
+            <span>Explorar funcionalidades</span>
+            <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-preferences">
+          <label>
+            <input type="checkbox" id="rememberLandingPref">
+            <span>Recordar mi preferencia y entrar directo al Dashboard en futuras visitas</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Hero Interactive 3D/Glass Showcase Preview -->
+      <div class="hero-showcase">
+        <!-- Floating Satellite Card: Next Exam -->
+        <div class="floating-card card-top-right">
+          <span style="font-size: 1.5rem;">🧪</span>
+          <div>
+            <div style="font-weight: 700; font-size: 0.88rem; color: #fff;">Cálculo Diferencial</div>
+            <div style="font-size: 0.75rem; color: var(--dp-cyan);">⏳ Faltan 3 días • Examen Parcial</div>
+          </div>
+        </div>
+
+        <!-- Main Dashboard Glass Preview Card -->
+        <div class="hero-main-card">
+          <div class="showcase-header">
+            <div class="showcase-student-info">
+              <div class="showcase-avatar">E</div>
+              <div>
+                <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Estudiante Pro</div>
+                <div style="font-size: 0.78rem; color: var(--dp-text-muted);">Ingeniería de Software</div>
+              </div>
+            </div>
+            <span class="badge-glow-purple" style="font-size: 0.72rem; padding: 4px 10px; border-radius: 9999px;">Nivel 5 • 840 XP</span>
+          </div>
+
+          <div class="showcase-metrics-grid">
+            <div class="showcase-metric-box">
+              <div class="showcase-metric-val" style="color: var(--dp-cyan);">18.5</div>
+              <div class="showcase-metric-lbl">Promedio Vigesimal</div>
+            </div>
+            <div class="showcase-metric-box">
+              <div class="showcase-metric-val" style="color: #a855f7;">4 / 5</div>
+              <div class="showcase-metric-lbl">Tareas de Hoy</div>
+            </div>
+            <div class="showcase-metric-box">
+              <div class="showcase-metric-val" style="color: #10b981;">7</div>
+              <div class="showcase-metric-lbl">Cursos Matriculados</div>
+            </div>
+            <div class="showcase-metric-box">
+              <div class="showcase-metric-val" style="color: #f59e0b;">5 Días</div>
+              <div class="showcase-metric-lbl">Racha de Estudio</div>
+            </div>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.03); border-radius: 12px; padding: 12px; border: 1px solid var(--dp-border);">
+            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 8px;">
+              <span style="color: var(--dp-text-secondary);">Progreso del Día</span>
+              <span style="color: var(--dp-cyan); font-weight: 700;">80%</span>
+            </div>
+            <div style="height: 6px; background: rgba(255,255,255,0.08); border-radius: 9999px; overflow: hidden;">
+              <div style="width: 80%; height: 100%; background: linear-gradient(90deg, var(--dp-purple), var(--dp-cyan)); border-radius: 9999px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Satellite Card: AI Assistant -->
+        <div class="floating-card card-bottom-left">
+          <span style="font-size: 1.5rem;">🤖</span>
+          <div>
+            <div style="font-weight: 700; font-size: 0.88rem; color: #fff;">StudentFlow AI</div>
+            <div style="font-size: 0.75rem; color: #c084fc;">Plan de estudio optimizado generado</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Funcionalidades Showcase Section -->
+    <section class="landing-section" id="landing-funcionalidades">
+      <div class="section-header-center">
+        <span class="section-tag">TODO EN UN SOLO LUGAR</span>
+        <h2 class="section-heading">Diseñado meticulosamente para estudiantes exigentes</h2>
+        <p class="section-description">
+          Integra tu horario académico, tus tareas pendientes, tus exámenes con cuenta regresiva y tus promedios en un ecosistema armonioso y veloz.
+        </p>
+      </div>
+
+      <div class="landing-features-grid">
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: var(--dp-cyan);">📅</div>
+          <h3 class="feature-box-title">Horario Semanal Vivo</h3>
+          <p class="feature-box-desc">Visualiza tus bloques de clase de lunes a domingo con aulas, docentes y código de colores adaptativo para móviles y escritorio.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #a855f7;">✅</div>
+          <h3 class="feature-box-title">Tareas & Prioridades</h3>
+          <p class="feature-box-desc">Organización clara entre tareas de hoy y próximas fechas. Filtros dinámicos, cálculo de días restantes y celebración con confeti al completar tu lista.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #f59e0b;">⏳</div>
+          <h3 class="feature-box-title">Exámenes con Countdown</h3>
+          <p class="feature-box-desc">Cuenta regresiva en vivo para que ninguna evaluación te tome por sorpresa. Registra temas a evaluar y genera planes de estudio anticipados.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #10b981;">📊</div>
+          <h3 class="feature-box-title">Calificaciones & Promedios</h3>
+          <p class="feature-box-desc">Sistema de evaluación en escala vigesimal (0–20) con recálculo automático de promedio general, desglose por materia y semáforo de desempeño.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #ec4899;">🎵</div>
+          <h3 class="feature-box-title">Study Music & Sonidos</h3>
+          <p class="feature-box-desc">Sintetizador Web Audio API nativo con Lluvia, Ruido Rosa y Ondas Alfa sin requerir conexión a internet, además de streams oficiales de Lofi 24/7.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #38bdf8;">🧠</div>
+          <h3 class="feature-box-title">Resúmenes & Notas</h3>
+          <p class="feature-box-desc">Anotaciones rápidas estilo post-it con buscador instantáneo y síntesis de clase estructurada bajo el método Cornell.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- StudentFlow AI Section -->
+    <section class="landing-section" id="landing-ai">
+      <div class="ai-showcase-banner">
+        <div>
+          <span class="section-tag">INTELIGENCIA ARTIFICIAL ACADÉMICA</span>
+          <h2 class="section-heading" style="font-size: 2.2rem; margin-top: 8px;">Tu copiloto de estudio las 24 horas</h2>
+          <p class="section-description" style="margin-bottom: 24px;">
+            StudentFlow AI comprende tu horario, detecta entregas en lenguaje natural, sugiere cronogramas de repaso y te ayuda a preparar simulacros personalizados.
+          </p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 28px; display: flex; flex-direction: column; gap: 10px; font-size: 0.95rem; color: var(--dp-text-secondary);">
+            <li>✨ <strong>Procesamiento Inteligente:</strong> Dicta o escribe "Tengo examen de Álgebra el viernes" y la IA prepara la ficha automáticamente.</li>
+            <li>✨ <strong>Control Total:</strong> Nada se guarda sin tu confirmación explícita.</li>
+            <li>✨ <strong>Modo Sin Conexión:</strong> Heurísticas locales para seguir organizando tu día incluso sin internet.</li>
+          </ul>
+          <button type="button" class="btn-hero-primary js-enter-app">
+            <span>Probar Asistente en la App</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <div class="ai-terminal-preview">
+          <div class="ai-term-bar">
+            <div class="ai-dot red"></div>
+            <div class="ai-dot yellow"></div>
+            <div class="ai-dot green"></div>
+          </div>
+          <div class="ai-prompt">student@flow:~$ asistente "Tengo práctica de Física el jueves a las 11 y ensayo para el lunes"</div>
+          <div class="ai-response">
+            🤖 [StudentFlow AI]:<br>
+            ✓ Curso detectado: Física (Jueves 11:00 AM) • Prioridad Alta<br>
+            ✓ Tarea detectada: Ensayo (Lunes) • Asignado a Comunicación<br>
+            ⏳ ¿Deseas agendar estas actividades con recordatorios? [S/N]
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productividad y Descanso Section -->
+    <section class="landing-section" id="landing-productividad">
+      <div class="section-header-center">
+        <span class="section-tag">PRODUCTIVIDAD BALANCEADA</span>
+        <h2 class="section-heading">Estudia con intensidad, descansa con propósito</h2>
+        <p class="section-description">
+          Integra sesiones Pomodoro de 25 minutos, seguimiento de vasos de agua, lecturas completadas y pausas activas con nuestro centro de juegos lógicos.
+        </p>
+      </div>
+
+      <div class="landing-features-grid">
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #f43f5e;">⏱️</div>
+          <h3 class="feature-box-title">Temporizador Pomodoro</h3>
+          <p class="feature-box-desc">Bloques de estudio concentrado con transiciones fluidas a pausas regenerativas para prevenir el agotamiento mental.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #06b6d4;">💧</div>
+          <h3 class="feature-box-title">Hábitos & Hidratación</h3>
+          <p class="feature-box-desc">Monitorea tus vasos de agua, páginas leídas y minutos de estudio diarios con barras de cumplimiento y metas saludables.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrapper" style="color: #8b5cf6;">🎮</div>
+          <h3 class="feature-box-title">Brain Breaks (Game Center)</h3>
+          <p class="feature-box-desc">Desafíos lógicos integrados durante tus descansos: Ajedrez, Sudoku, 2048, Damas, Memoria y Tres en Raya.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acerca de Section -->
+    <section class="landing-section" id="landing-acerca">
+      <div class="section-header-center">
+        <span class="section-tag">PRIVACIDAD & RENDIMIENTO</span>
+        <h2 class="section-heading">Creado sin intermediarios ni muros de pago</h2>
+        <p class="section-description">
+          StudentFlow funciona en tu navegador sin requerir registro obligatorio ni vender tus datos académicos. Tu información te pertenece y se almacena en tu dispositivo.
+        </p>
+      </div>
+
+      <!-- Final Call To Action Banner -->
+      <div class="landing-cta-final">
+        <h2 style="font-size: clamp(2rem, 3.5vw, 2.8rem); font-weight: 800; color: #fff; margin-bottom: 16px;">
+          ¿Listo para dominar tu semestre académico?
+        </h2>
+        <p style="font-size: 1.15rem; color: var(--dp-text-secondary); max-width: 600px; margin: 0 auto 30px;">
+          Comienza hoy mismo a organizar tus clases, exámenes y tareas con la interfaz más avanzada y agradable para estudiantes.
+        </p>
+        <button type="button" class="btn-hero-primary js-enter-app" style="font-size: 1.15rem; padding: 18px 40px;">
+          <span>Entrar a StudentFlow 2.0</span>
+          <span>⚡</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Landing Footer -->
+    <footer class="landing-footer">
+      <div>
+        <strong>StudentFlow 2.0</strong> — Diseñado para la excelencia académica estudiantil.
+      </div>
+      <div>
+        <span>100% Privado • Almacenamiento Local • Sin Anuncios</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- App Layout Container -->
+  <div class="app-container">
+
+    <!-- ======================================================================
+         SIDEBAR NAVIGATION (Fixed in Desktop, Slide-over Drawer in Mobile)
+         ====================================================================== -->
+    <aside class="sidebar" id="sidebar" aria-label="Menú principal de navegación">
+      <div class="sidebar-header">
+        <a href="#inicio" class="brand-logo">
+          <div class="brand-icon-wrap">✨</div>
+          <div class="brand-text">
+            <span class="brand-title">StudentFlow</span>
+            <span class="brand-tag">Agenda Digital</span>
+          </div>
+        </a>
+        <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Cerrar menú lateral">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul class="sidebar-nav-list">
+          <li>
+            <a href="#inicio" class="nav-link active">
+              <span class="nav-icon">🏠</span>
+              <span>Inicio</span>
+            </a>
+          </li>
+          <li>
+            <a href="#horario" class="nav-link">
+              <span class="nav-icon">📅</span>
+              <span>Mi Horario</span>
+            </a>
+          </li>
+          <li>
+            <a href="#tareas" class="nav-link">
+              <span class="nav-icon">✅</span>
+              <span>Tareas de Hoy</span>
+              <span class="nav-badge" id="sidebarTasksBadge">Hoy</span>
+            </a>
+          </li>
+          <li>
+            <a href="#proximas-tareas" class="nav-link">
+              <span class="nav-icon">📌</span>
+              <span>Próximas Tareas</span>
+            </a>
+          </li>
+          <li>
+            <a href="#examenes" class="nav-link">
+              <span class="nav-icon">🧪</span>
+              <span>Próximos Exámenes</span>
+            </a>
+          </li>
+          <li>
+            <a href="#cursos" class="nav-link">
+              <span class="nav-icon">📚</span>
+              <span>Mis Cursos</span>
+            </a>
+          </li>
+          <li>
+            <a href="#notas" class="nav-link">
+              <span class="nav-icon">📝</span>
+              <span>Notas Rápidas</span>
+            </a>
+          </li>
+          <li>
+            <a href="#resumen" class="nav-link">
+              <span class="nav-icon">🧠</span>
+              <span>Resumen de Clase</span>
+            </a>
+          </li>
+          <li>
+            <a href="#calificaciones" class="nav-link">
+              <span class="nav-icon">📊</span>
+              <span>Calificaciones</span>
+            </a>
+          </li>
+          <li>
+            <a href="#musica" class="nav-link">
+              <span class="nav-icon">🎵</span>
+              <span>Study Music</span>
+            </a>
+          </li>
+          <li>
+            <a href="#progreso" class="nav-link">
+              <span class="nav-icon">📈</span>
+              <span>Mi Progreso</span>
+            </a>
+          </li>
+          <li>
+            <a href="#habitos" class="nav-link">
+              <span class="nav-icon">💧</span>
+              <span>Tracker de Hábitos</span>
+            </a>
+          </li>
+          <li>
+            <a href="#calendario" class="nav-link">
+              <span class="nav-icon">📆</span>
+              <span>Calendario</span>
+            </a>
+          </li>
+          <li>
+            <a href="#configuracion" class="nav-link">
+              <span class="nav-icon">⚙️</span>
+              <span>Configuración</span>
+            </a>
+          </li>
+
+          <!-- StudentFlow 2.0 Extended Navigation Modules -->
+          <li style="margin: 16px 0 6px 14px; font-size: 0.7rem; font-weight: 800; color: var(--dp-cyan); text-transform: uppercase; letter-spacing: 1.2px;">
+            ✨ StudentFlow 2.0
+          </li>
+          <li>
+            <a href="#ai-study-center" class="nav-link">
+              <span class="nav-icon">🤖</span>
+              <span>AI Study Center</span>
+            </a>
+          </li>
+          <li>
+            <a href="#game-center" class="nav-link">
+              <span class="nav-icon">🎮</span>
+              <span>Brain Breaks</span>
+              <span class="nav-badge" style="background: rgba(139, 92, 246, 0.2); color: #c084fc;">Juegos</span>
+            </a>
+          </li>
+          <li>
+            <a href="#flashcards-section" class="nav-link">
+              <span class="nav-icon">🧠</span>
+              <span>Flashcards 3D</span>
+            </a>
+          </li>
+          <li>
+            <a href="#document-intelligence" class="nav-link">
+              <span class="nav-icon">📑</span>
+              <span>Doc Intelligence</span>
+            </a>
+          </li>
+          <li>
+            <a href="#focus-room-section" class="nav-link">
+              <span class="nav-icon">🎧</span>
+              <span>Focus Room</span>
+            </a>
+          </li>
+          <li>
+            <a href="#exam-mode-section" class="nav-link">
+              <span class="nav-icon">🎯</span>
+              <span>Exam Mode</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-quick-profile" onclick="StudentFlow.navigateTo('#configuracion')" title="Ver perfil y ajustes">
+          <div class="user-avatar">
+            <span id="sidebarAvatarLetter">E</span>
+            <span class="status-dot"></span>
+          </div>
+          <div class="user-meta">
+            <span class="user-name" id="sidebarUserName">Estudiante</span>
+            <span class="user-role" id="sidebarUserRole">Desarrollo de Software</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ======================================================================
+         MAIN CONTENT WRAPPER
+         ====================================================================== -->
+    <div class="main-wrapper">
+
+      <!-- TOP HEADER (STICKY) -->
+      <header class="top-header">
+        <div class="header-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">
+            ☰
+          </button>
+          <div class="header-date-badge">
+            <span>📅</span>
+            <span id="currentDateText">Cargando fecha...</span>
+            <span>•</span>
+            <span class="live-clock" id="liveClock">00:00:00</span>
+          </div>
+        </div>
+
+        <!-- Global Search Bar with Live Results -->
+        <div class="header-search">
+          <div class="search-input-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="globalSearchInput" placeholder="Buscar cursos, tareas, notas, exámenes..." autocomplete="off">
+          </div>
+          <div class="search-results-dropdown" id="searchResultsDropdown"></div>
+        </div>
+
+        <!-- Controls: Notifications & Dark Mode Toggle -->
+        <div class="header-right">
+          <button class="header-action-btn" id="notifToggleBtn" aria-label="Notificaciones" title="Ver notificaciones">
+            🔔
+            <span class="btn-badge" id="notifBadge" style="display: none;">0</span>
+          </button>
+
+          <!-- Notifications Panel Dropdown -->
+          <div class="notifications-panel" id="notificationsPanel">
+            <div class="panel-header">
+              <span class="panel-title">Notificaciones y Alertas</span>
+              <span style="font-size: 0.76rem; color: var(--primary); font-weight: 700;">StudentFlow</span>
+            </div>
+            <div class="panel-list" id="notificationsList">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+
+          <button class="header-action-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema de color" title="Alternar Modo Claro / Oscuro">
+            🌙
+          </button>
+        </div>
+      </header>
+
+      <!-- ======================================================================
+           STICKY SUBNAV (SECOND NAVIGATION INDEX - APPAREARS ON SCROLL)
+           ====================================================================== -->
+      <nav class="sticky-subnav" id="stickySubnav" aria-label="Navegación rápida fija">
+        <div class="sticky-brand-mini">
+          <span>✨</span>
+          <span>StudentFlow</span>
+        </div>
+        <div class="sticky-links-wrap">
+          <a href="#inicio" class="sticky-nav-item active">Inicio</a>
+          <a href="#horario" class="sticky-nav-item">Horario</a>
+          <a href="#tareas" class="sticky-nav-item">Tareas</a>
+          <a href="#examenes" class="sticky-nav-item">Exámenes</a>
+          <a href="#cursos" class="sticky-nav-item">Cursos</a>
+          <a href="#notas" class="sticky-nav-item">Notas</a>
+          <a href="#resumen" class="sticky-nav-item">Resumen</a>
+          <a href="#calificaciones" class="sticky-nav-item">Calificaciones</a>
+          <a href="#musica" class="sticky-nav-item">Música</a>
+          <a href="#progreso" class="sticky-nav-item">Progreso</a>
+          <a href="#habitos" class="sticky-nav-item">Hábitos</a>
+          <a href="#calendario" class="sticky-nav-item">Calendario</a>
+        </div>
+      </nav>
+
+      <!-- ======================================================================
+           PAGE CONTENT CONTAINER
+           ====================================================================== -->
+      <main class="content-area">
+
+        <!-- ------------------------------------------------------------------
+             1. HERO & RESUMEN DEL DÍA (#inicio)
+             ------------------------------------------------------------------ -->
+        <section id="inicio" class="section-container" aria-label="Panel Principal de Bienvenida">
+          <!-- Hero Card -->
+          <div class="card hero-card">
+            <div class="hero-content">
+              <div class="hero-pill">
+                <span>🎓</span>
+                <span>Tu Espacio Académico Personal</span>
+              </div>
+              <h1 class="hero-title" id="dynamicGreeting">
+                ¡Buenos días, <span class="highlight-text">Estudiante</span>! ☀️
+              </h1>
+              <p class="hero-status-text" id="heroStatusText">
+                <span class="pulse-dot"></span>
+                Organiza tus clases, tareas y objetivos en un solo lugar.
+              </p>
+              <div class="hero-quote-box">
+                <span id="motivationalQuote">"El éxito es la suma de pequeños esfuerzos repetidos cada día."</span>
+                <span id="quoteAuthor" style="display: block; font-size: 0.78rem; margin-top: 4px; font-weight: 700;">— Robert Collier</span>
+                <button class="quote-refresh-btn" id="quoteRefreshBtn" title="Cambiar frase inspiradora">🔄</button>
+              </div>
+            </div>
+            <div class="hero-media-wrap">
+              <img src="assets/images/hero.jpg" alt="Escritorio de estudio moderno con laptop y apuntes organizados" loading="lazy">
+              <div class="hero-float-badge">
+                <span>📚</span>
+                <span>Enfoque y Productividad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gamification & XP Progress Bar (StudentFlow 2.0) -->
+          <div class="gamification-summary-bar" style="margin-top: 24px;">
+            <div style="flex: 1; min-width: 260px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 1.5rem;">⚡</span>
+                <div>
+                  <div style="font-size: 0.95rem; font-weight: 800; color: #fff;">
+                    <span id="levelValueDisplay">Nivel 2</span> • <span id="xpValueDisplay" style="color: var(--dp-cyan);">280 XP</span>
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--dp-text-muted);">Progreso hacia el siguiente nivel</div>
+                </div>
+              </div>
+              <div class="xp-progress-track">
+                <div class="xp-progress-fill" id="xpProgressFill" style="width: 45%;"></div>
+              </div>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+              <div style="text-align: center;">
+                <div style="font-size: 1.2rem; font-weight: 800; color: #f59e0b;" id="streakValueDisplay">3 Días</div>
+                <div style="font-size: 0.72rem; color: var(--dp-text-muted);">🔥 Racha Activa</div>
+              </div>
+              <div id="badgesGridContainer" style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <!-- Dynamically populated badges -->
+              </div>
+            </div>
+
+            <!-- Daily Missions Quick Box -->
+            <div style="width: 100%; border-top: 1px solid var(--dp-border); padding-top: 14px; margin-top: 6px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <span style="font-size: 0.8rem; font-weight: 700; color: var(--dp-cyan); text-transform: uppercase; letter-spacing: 1px;">
+                  🎯 Misiones Diarias del Estudiante
+                </span>
+                <span style="font-size: 0.75rem; color: var(--dp-text-muted);">Completa para ganar XP extra</span>
+              </div>
+              <div id="dailyMissionsList" style="display: flex; flex-direction: column; gap: 8px;">
+                <!-- Dynamically populated missions -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions Bar (Acciones Rápidas) -->
+          <div class="quick-actions-bar" style="margin-top: 24px;">
+            <div class="quick-actions-title">
+              <span>⚡</span>
+              <span>Acciones Rápidas:</span>
+            </div>
+            <div class="quick-buttons-row">
+              <button class="quick-btn" onclick="StudentFlow.openNewTaskModal()">
+                <span>+</span> <span>Nueva tarea</span>
+              </button>
+              <button class="quick-btn" onclick="StudentFlow.openNewNoteModal()">
+                <span>+</span> <span>Nueva nota</span>
+              </button>
+              <button class="quick-btn" onclick="StudentFlow.openNewCourseModal()">
+                <span>+</span> <span>Nuevo curso</span>
+              </button>
+              <button class="quick-btn" onclick="StudentFlow.openNewExamModal()">
+                <span>+</span> <span>Nuevo examen</span>
+              </button>
+              <button class="quick-btn" onclick="StudentFlow.openNewSummaryModal()">
+                <span>+</span> <span>Nuevo resumen</span>
+              </button>
+              <button class="quick-btn" onclick="StudentFlow.openNewGradeModal()">
+                <span>+</span> <span>Registrar nota</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats Grid (Resumen del Día) -->
+          <div class="stats-grid" style="margin-top: 24px;">
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Tareas pendientes</span>
+                <div class="stat-icon">📋</div>
+              </div>
+              <div class="stat-value" id="statPendingTasks">0</div>
+              <div class="stat-footer">
+                <span>✅</span> <span>Por resolver hoy</span>
+              </div>
+            </div>
+
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Próximo examen</span>
+                <div class="stat-icon">🧪</div>
+              </div>
+              <div class="stat-value" id="statNextExam" style="font-size: 1.45rem;">—</div>
+              <div class="stat-footer">
+                <span>⏳</span> <span>Cuenta regresiva</span>
+              </div>
+            </div>
+
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Promedio general</span>
+                <div class="stat-icon">📊</div>
+              </div>
+              <div class="stat-value" id="statGPA">17.8</div>
+              <div class="stat-footer">
+                <span>⭐</span> <span>Escala vigesimal (0-20)</span>
+              </div>
+            </div>
+
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Mis Cursos</span>
+                <div class="stat-icon">📚</div>
+              </div>
+              <div class="stat-value" id="statCoursesCount">7</div>
+              <div class="stat-footer">
+                <span>🎓</span> <span>Ciclo actual activo</span>
+              </div>
+            </div>
+
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Progreso Semanal</span>
+                <div class="stat-icon">📈</div>
+              </div>
+              <div class="stat-value" id="statProgressWeekly">80%</div>
+              <div class="stat-footer">
+                <span>🎯</span> <span>Tareas completadas</span>
+              </div>
+            </div>
+
+            <div class="card stat-card">
+              <div class="stat-card-top">
+                <span class="stat-label">Hábitos de Hoy</span>
+                <div class="stat-icon">💧</div>
+              </div>
+              <div class="stat-value" id="statHabitsToday">3/6</div>
+              <div class="stat-footer">
+                <span>✨</span> <span>Objetivos diarios</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Index 1 (Índice 1 de acceso rápido) -->
+          <div class="quick-index-nav" style="margin-top: 24px;">
+            <div class="quick-index-title">Índice de Navegación Rápida:</div>
+            <div class="quick-index-grid">
+              <a href="#inicio" class="quick-index-link active">🏠 Inicio</a>
+              <a href="#horario" class="quick-index-link">📅 Horario</a>
+              <a href="#tareas" class="quick-index-link">✅ Tareas</a>
+              <a href="#proximas-tareas" class="quick-index-link">📌 Próximas</a>
+              <a href="#examenes" class="quick-index-link">🧪 Exámenes</a>
+              <a href="#cursos" class="quick-index-link">📚 Cursos</a>
+              <a href="#notas" class="quick-index-link">📝 Notas</a>
+              <a href="#resumen" class="quick-index-link">🧠 Resumen</a>
+              <a href="#calificaciones" class="quick-index-link">📊 Calificaciones</a>
+              <a href="#musica" class="quick-index-link">🎵 Música</a>
+              <a href="#progreso" class="quick-index-link">📈 Progreso</a>
+              <a href="#habitos" class="quick-index-link">💧 Hábitos</a>
+              <a href="#calendario" class="quick-index-link">📆 Calendario</a>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             2. HORARIO SEMANAL (#horario)
+             ------------------------------------------------------------------ -->
+        <section id="horario" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📅</div>
+              <div>
+                <h2 class="section-title">Mi Horario Semanal</h2>
+                <p class="section-subtitle">Visualiza y gestiona tus clases de Lunes a Domingo con aulas y docentes.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewScheduleModal()">
+                <span>+</span> <span>Agregar Clase</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Schedule Grid with responsive horizontal scroll -->
+          <div class="schedule-table-wrap">
+            <div class="schedule-grid" id="scheduleGrid">
+              <!-- Dynamically rendered -->
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             3. TAREAS DE HOY (#tareas) & PRÓXIMAS TAREAS (#proximas-tareas)
+             ------------------------------------------------------------------ -->
+        <section id="tareas" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">✅</div>
+              <div>
+                <h2 class="section-title">Tareas de Hoy</h2>
+                <p class="section-subtitle">Marca tus tareas completadas para sumar al progreso diario.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewTaskModal()">
+                <span>+</span> <span>Nueva Tarea</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tasks-container-grid">
+            <!-- Left: Today's Tasks List with filter pills -->
+            <div>
+              <div class="tasks-filter-bar">
+                <button class="task-filter-pill active" data-filter="all">Todas</button>
+                <button class="task-filter-pill" data-filter="pending">Pendientes</button>
+                <button class="task-filter-pill" data-filter="completed">Completadas</button>
+              </div>
+              <div class="tasks-list" id="tasksContainer">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+
+            <!-- Right: Upcoming Tasks Column (#proximas-tareas) -->
+            <div id="proximas-tareas">
+              <div class="card" style="padding: 22px;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                  <h3 style="font-size: 1.1rem; font-weight: 800; display: flex; align-items: center; gap: 8px;">
+                    <span>📌</span> <span>Próximas Tareas</span>
+                  </h3>
+                  <span style="font-size: 0.74rem; font-weight: 700; color: var(--primary);">Cronológico</span>
+                </div>
+                <div class="upcoming-tasks-list" id="upcomingTasksContainer">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             4. PRÓXIMOS EXÁMENES (#examenes)
+             ------------------------------------------------------------------ -->
+        <section id="examenes" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">🧪</div>
+              <div>
+                <h2 class="section-title">Próximos Exámenes & Evaluaciones</h2>
+                <p class="section-subtitle">Cuenta regresiva automática para que nada te tome por sorpresa.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewExamModal()">
+                <span>+</span> <span>Nuevo Examen</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="exams-grid" id="examsContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             5. MIS CURSOS (#cursos)
+             ------------------------------------------------------------------ -->
+        <section id="cursos" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📚</div>
+              <div>
+                <h2 class="section-title">Mis Cursos</h2>
+                <p class="section-subtitle">Tarjetas detalladas con docentes, notas, promedios y tu espacio de apuntes.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewCourseModal()">
+                <span>+</span> <span>Nuevo Curso</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="courses-grid" id="coursesContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             6. NOTAS RÁPIDAS (#notas)
+             ------------------------------------------------------------------ -->
+        <section id="notas" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📝</div>
+              <div>
+                <h2 class="section-title">Notas Rápidas</h2>
+                <p class="section-subtitle">Tarjetas estilo post-it con buscador integrado y marcador de favoritas.</p>
+              </div>
+            </div>
+            <div class="notes-header-actions">
+              <input type="text" id="notesSearchInput" class="notes-search-input" placeholder="🔍 Filtrar notas...">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewNoteModal()">
+                <span>+</span> <span>Nueva Nota</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="notes-grid" id="notesContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             7. RESUMEN DE CLASE (#resumen)
+             ------------------------------------------------------------------ -->
+        <section id="resumen" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">🧠</div>
+              <div>
+                <h2 class="section-title">Resumen de Clase</h2>
+                <p class="section-subtitle">Sintetiza lo aprendido en clase: conceptos, fórmulas y tareas asociadas.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewSummaryModal()">
+                <span>+</span> <span>Nuevo Resumen</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="summaries-grid" id="summariesContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             8. CALIFICACIONES Y PROMEDIOS (#calificaciones)
+             ------------------------------------------------------------------ -->
+        <section id="calificaciones" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📊</div>
+              <div>
+                <h2 class="section-title">Calificaciones y Promedio General</h2>
+                <p class="section-subtitle">Seguimiento exacto de tus notas en escala vigesimal con estado de rendimiento.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="btn btn-primary" onclick="StudentFlow.openNewGradeModal()">
+                <span>+</span> <span>Registrar Calificación</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grades-container-grid">
+            <!-- Left: Overall GPA Circle Card -->
+            <div class="card gpa-card">
+              <div class="gpa-circle">
+                <span class="gpa-number" id="overallGpaDisplay">17.8</span>
+                <span class="gpa-scale">Promedio Global</span>
+              </div>
+              <div class="gpa-status-badge" id="gpaStatusBadge">
+                🌟 Rendimiento Excelente
+              </div>
+              <p style="font-size: 0.82rem; color: var(--text-muted);">
+                Calculado en base a todas las actividades evaluadas registradas en el sistema.
+              </p>
+            </div>
+
+            <!-- Right: Grades list -->
+            <div class="card grades-table-card">
+              <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 16px;">
+                Últimas Notas Registradas
+              </h3>
+              <div class="grades-list" id="gradesListContainer">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             9. STUDY MUSIC PLAYER (#musica & #playlist)
+             ------------------------------------------------------------------ -->
+        <section id="musica" class="section-container">
+          <!-- Also targeted by #playlist links -->
+          <div id="playlist" style="position: relative; top: -80px;"></div>
+
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">🎵</div>
+              <div>
+                <h2 class="section-title">Study Music Player</h2>
+                <p class="section-subtitle">Música ambiental sintetizada en vivo, Lofi oficial y relajación para concentrarte.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="music-player-container">
+            <!-- Vinyl & Player Widget -->
+            <div class="card vinyl-player-card">
+              <div class="vinyl-disc-wrap" id="vinylDiscWrap">
+                <div class="vinyl-disc"></div>
+                <img src="assets/images/playlist.jpg" alt="Portada de Study Playlist" class="vinyl-center-img">
+              </div>
+
+              <div class="player-track-info">
+                <span class="track-name" id="playerTrackName">Lofi Beats & Deep Focus</span>
+                <span class="track-artist" id="playerTrackArtist">Concentración para Estudiar</span>
+              </div>
+
+              <!-- Animated Sound Wave Equalizer -->
+              <div class="sound-waves" id="playerSoundWaves">
+                <div class="sound-wave-bar"></div>
+                <div class="sound-wave-bar"></div>
+                <div class="sound-wave-bar"></div>
+                <div class="sound-wave-bar"></div>
+                <div class="sound-wave-bar"></div>
+              </div>
+
+              <!-- Controls -->
+              <div class="player-controls-row">
+                <button class="player-btn-nav" onclick="StudentFlow.selectYouTubeStream(0)" title="Anterior">⏮</button>
+                <button class="player-btn-main" id="musicPlayToggleBtn" onclick="StudentFlow.toggleMusicPlay()" title="Reproducir / Pausar">▶</button>
+                <button class="player-btn-nav" onclick="StudentFlow.selectYouTubeStream(1)" title="Siguiente">⏭</button>
+              </div>
+
+              <!-- Volume Slider -->
+              <div class="volume-control-wrap">
+                <span>🔈</span>
+                <input type="range" class="volume-slider" id="musicVolume" min="0" max="1" step="0.05" value="0.5" oninput="StudentFlow.setMusicVolume(this.value)">
+                <span>🔊</span>
+              </div>
+            </div>
+
+            <!-- Ambient Sound Generator & YouTube Live Stream Options -->
+            <div class="card playlists-manager-card">
+              <div>
+                <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 8px;">
+                  Generador de Sonidos Ambientales (Web Audio 100% Offline)
+                </h3>
+                <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 14px;">
+                  Sonidos relajantes sintetizados al instante directamente en tu navegador sin comerciales ni interrupciones:
+                </p>
+                <div class="ambient-sounds-grid">
+                  <button class="ambient-btn" onclick="StudentFlow.playAmbientSound('rain')">
+                    <span class="ambient-icon">🌧️</span>
+                    <span>Lluvia Suave</span>
+                  </button>
+                  <button class="ambient-btn" onclick="StudentFlow.playAmbientSound('binaural')">
+                    <span class="ambient-icon">🧘</span>
+                    <span>Ondas Alfa</span>
+                  </button>
+                  <button class="ambient-btn" onclick="StudentFlow.playAmbientSound('noise')">
+                    <span class="ambient-icon">🍃</span>
+                    <span>Ruido Rosa</span>
+                  </button>
+                  <button class="ambient-btn" onclick="StudentFlow.playAmbientSound('none')">
+                    <span class="ambient-icon">⏹️</span>
+                    <span>Silencio</span>
+                  </button>
+                </div>
+              </div>
+
+              <div style="margin-top: 10px;">
+                <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 10px;">
+                  Canales Oficiales en Vivo de Estudio
+                </h3>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px;">
+                  <button class="btn btn-secondary btn-sm" onclick="StudentFlow.selectYouTubeStream(0)">🎧 Lofi Girl 24/7</button>
+                  <button class="btn btn-secondary btn-sm" onclick="StudentFlow.selectYouTubeStream(1)">📚 Chillhop Focus</button>
+                  <button class="btn btn-secondary btn-sm" onclick="StudentFlow.selectYouTubeStream(2)">🎹 Mozart Clásico</button>
+                  <button class="btn btn-secondary btn-sm" onclick="StudentFlow.selectYouTubeStream(3)">☕ Cozy Coffee Shop</button>
+                </div>
+                <!-- Embed Container with clean iframe -->
+                <iframe id="studyMusicEmbedFrame" class="embed-player-frame" src="https://www.youtube.com/embed/jfKfPfyJRdk" title="Study Music Stream" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             10. MI PROGRESO (#progreso)
+             ------------------------------------------------------------------ -->
+        <section id="progreso" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📈</div>
+              <div>
+                <h2 class="section-title">Mi Progreso & Productividad</h2>
+                <p class="section-subtitle">Lleva el conteo diario de páginas, hidratación y tiempo de estudio con temporizador.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="progress-metrics-grid">
+            <!-- Study Timer Widget -->
+            <div class="card study-timer-card">
+              <div>
+                <div style="display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--primary);">
+                  <span>⏱️</span> <span>Temporizador de Concentración (Pomodoro 25 min)</span>
+                </div>
+                <div class="timer-display" id="studyTimerDisplay">25:00</div>
+              </div>
+              <div class="timer-buttons-row">
+                <button class="btn btn-primary" id="studyTimerToggleBtn" onclick="StudentFlow.toggleStudyTimer()">
+                  ▶ Iniciar
+                </button>
+                <button class="btn btn-secondary" onclick="StudentFlow.resetStudyTimer()">
+                  🔄 Restablecer
+                </button>
+              </div>
+            </div>
+
+            <!-- Pages Read Counter -->
+            <div class="card metric-counter-card">
+              <div class="counter-info">
+                <div class="counter-title"><span>📖</span> Páginas Leídas</div>
+                <div class="counter-value-large" id="progressPagesCount">25 pág.</div>
+              </div>
+              <div class="counter-controls">
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('pages', -1)">−</button>
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('pages', 1)">+</button>
+              </div>
+            </div>
+
+            <!-- Water Glasses Counter -->
+            <div class="card metric-counter-card">
+              <div class="counter-info">
+                <div class="counter-title"><span>💧</span> Vasos de Agua</div>
+                <div class="counter-value-large" id="progressWaterCount">5 vasos</div>
+              </div>
+              <div class="counter-controls">
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('water', -1)">−</button>
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('water', 1)">+</button>
+              </div>
+            </div>
+
+            <!-- Study Minutes Counter -->
+            <div class="card metric-counter-card">
+              <div class="counter-info">
+                <div class="counter-title"><span>⏰</span> Minutos Estudiados</div>
+                <div class="counter-value-large" id="progressStudyCount">45 min</div>
+              </div>
+              <div class="counter-controls">
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('study', -15)">−15</button>
+                <button class="counter-btn" onclick="StudentFlow.changeProgressCounter('study', 15)">+15</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             11. TRACKER DE HÁBITOS (#habitos)
+             ------------------------------------------------------------------ -->
+        <section id="habitos" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">💧</div>
+              <div>
+                <h2 class="section-title">Tracker de Hábitos Saludables</h2>
+                <p class="section-subtitle">Construye una rutina sólida para potenciar tu rendimiento académico y bienestar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="habits-container">
+            <div class="habits-list" id="habitsListContainer">
+              <!-- Dynamically populated -->
+            </div>
+
+            <div class="card habit-progress-card">
+              <h3 style="font-size: 1.1rem; font-weight: 800;">Cumplimiento Hoy</h3>
+              <div class="habit-progress-ring">
+                <span class="ring-percent" id="habitPercentDisplay">50%</span>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--text-muted);">
+                ¡Alcanzar el 100% de hábitos diarios desbloquea la celebración especial! 🎉
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             12. CALENDARIO MENSUAL (#calendario / #agenda)
+             ------------------------------------------------------------------ -->
+        <section id="calendario" class="section-container">
+          <!-- Also targeted by #agenda -->
+          <div id="agenda" style="position: relative; top: -80px;"></div>
+
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">📆</div>
+              <div>
+                <h2 class="section-title">Calendario Mensual & Agenda</h2>
+                <p class="section-subtitle">Haz clic en cualquier día para visualizar sus tareas y exámenes programados.</p>
+              </div>
+            </div>
+            <div class="section-actions">
+              <button class="calendar-nav-btn" onclick="StudentFlow.changeCalendarMonth(-1)" title="Mes anterior">◀</button>
+              <button class="calendar-nav-btn" onclick="StudentFlow.changeCalendarMonth(1)" title="Mes siguiente">▶</button>
+            </div>
+          </div>
+
+          <div class="card calendar-wrap-card">
+            <div class="calendar-header">
+              <h3 class="calendar-month-title" id="calendarMonthTitle">Mes Año</h3>
+              <span style="font-size: 0.82rem; color: var(--primary); font-weight: 700;">Vista Interactiva</span>
+            </div>
+            <div class="calendar-grid">
+              <div class="calendar-day-head">Lun</div>
+              <div class="calendar-day-head">Mar</div>
+              <div class="calendar-day-head">Mié</div>
+              <div class="calendar-day-head">Jue</div>
+              <div class="calendar-day-head">Vie</div>
+              <div class="calendar-day-head">Sáb</div>
+              <div class="calendar-day-head">Dom</div>
+            </div>
+            <div class="calendar-grid" id="calendarDaysGrid" style="margin-top: 8px;">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             13. CONFIGURACIÓN (#configuracion)
+             ------------------------------------------------------------------ -->
+        <section id="configuracion" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge">⚙️</div>
+              <div>
+                <h2 class="section-title">Ajustes & Personalización</h2>
+                <p class="section-subtitle">Configura tus preferencias, modo oscuro, variantes visuales y gestión de datos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="settings-grid">
+            <!-- Student Profile Settings -->
+            <div class="card settings-card">
+              <h3 style="font-size: 1.1rem; font-weight: 800;">Perfil del Estudiante</h3>
+              <div class="settings-group">
+                <label class="settings-label" for="settingStudentName">Nombre o Apodo:</label>
+                <input type="text" id="settingStudentName" class="settings-input" placeholder="Tu nombre...">
+              </div>
+              <div class="settings-group">
+                <label class="settings-label" for="settingStudentRole">Carrera o Grado:</label>
+                <input type="text" id="settingStudentRole" class="settings-input" placeholder="Ej: Desarrollo de Software">
+              </div>
+              <button class="btn btn-primary" id="saveSettingsBtn" style="margin-top: 8px;">
+                💾 Guardar Perfil
+              </button>
+            </div>
+
+            <!-- Appearance Settings -->
+            <div class="card settings-card">
+              <h3 style="font-size: 1.1rem; font-weight: 800;">Estilo & Visuales</h3>
+              <div class="settings-group">
+                <label class="settings-label" for="settingTheme">Tema de Color:</label>
+                <select id="settingTheme" class="settings-input">
+                  <option value="light">☀️ Modo Claro (Light Mode)</option>
+                  <option value="dark">🌙 Modo Oscuro (Dark Mode)</option>
+                </select>
+              </div>
+              <div class="settings-group">
+                <label class="settings-label">Variante Visual:</label>
+                <div class="variant-buttons-row">
+                  <button type="button" class="variant-btn" data-variant="minimalista" onclick="StudentFlow.setVisualVariant('minimalista')">
+                    Minimalista 🤍
+                  </button>
+                  <button type="button" class="variant-btn active" data-variant="colorida" onclick="StudentFlow.setVisualVariant('colorida')">
+                    Colorida 🎨
+                  </button>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 10px;">
+                <label class="settings-label" for="settingAnimations">Animaciones e Interacciones:</label>
+                <input type="checkbox" id="settingAnimations" checked style="width: 20px; height: 20px; accent-color: var(--primary);">
+              </div>
+            </div>
+
+            <!-- Data & Storage Management -->
+            <div class="card settings-card">
+              <h3 style="font-size: 1.1rem; font-weight: 800;">Almacenamiento Local (localStorage)</h3>
+              <p style="font-size: 0.84rem; color: var(--text-muted);">
+                Tus datos se guardan de forma privada y permanente en tu dispositivo. Puedes restablecer los datos de ejemplo o limpiar todo el contenido.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 8px;">
+                <button class="btn btn-secondary" id="resetDefaultsBtn">
+                  🔄 Restablecer Datos de Ejemplo
+                </button>
+                <button class="btn btn-outline" id="clearAllDataBtn" style="color: var(--coral); border-color: var(--coral-light);">
+                  ⚠️ Limpiar Todos Mis Datos
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             14. STUDENTFLOW AI & AI STUDY CENTER (#ai-study-center)
+             ================================================================== -->
+        <section id="ai-study-center" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, var(--dp-purple), var(--dp-cyan)); color: #fff;">🤖</div>
+              <div>
+                <h2 class="section-title">AI Study Center</h2>
+                <p class="section-subtitle">Asistente inteligente para planificar tu jornada, sintetizar apuntes y generar simulacros.</p>
+              </div>
+            </div>
+            <div id="turnstileContainer"></div>
+          </div>
+
+          <div class="card" style="padding: 24px;">
+            <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px;">
+              <button type="button" class="btn btn-primary" id="aiGenPlanBtn">
+                <span>📅</span> <span>Generar Plan de Estudio Diario</span>
+              </button>
+              <button type="button" class="btn btn-secondary" id="aiGenFlashcardsBtn">
+                <span>🧠</span> <span>Generar Flashcards de Muestra</span>
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="StudentFlow.navigateTo('#exam-mode-section')">
+                <span>🧪</span> <span>Preparar Simulacro de Examen</span>
+              </button>
+            </div>
+
+            <div id="aiStudyPlanContainer">
+              <div style="background: rgba(255,255,255,0.03); border: 1px dashed var(--dp-border); border-radius: 14px; padding: 20px; text-align: center; color: var(--dp-text-secondary);">
+                <span>💡 Haz clic en "Generar Plan de Estudio Diario" o abre el chat flotante para conversar con tu asistente.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             15. BRAIN BREAKS: GAME CENTER (#game-center)
+             ================================================================== -->
+        <section id="game-center" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, #7c3aed, #ec4899); color: #fff;">🎮</div>
+              <div>
+                <h2 class="section-title">Brain Breaks: Game Center</h2>
+                <p class="section-subtitle">Pausas activas y desafíos lógicos integrados con tus descansos Pomodoro.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-center-container">
+            <!-- Pomodoro Lock Banner -->
+            <div class="game-pomodoro-lock" id="gamePomodoroLock">
+              <span style="font-size: 2rem;">🔒</span>
+              <h3 style="font-size: 1.15rem; color: #fff; margin: 8px 0 4px;">Modo Concentración Activo</h3>
+              <p style="font-size: 0.88rem; color: var(--dp-text-secondary); max-width: 500px; margin: 0 auto 14px;">
+                Los juegos se desbloquean automáticamente al comenzar tus descansos Pomodoro de 5 o 15 minutos.
+              </p>
+              <button type="button" class="btn btn-secondary" id="bypassGameLockBtn" style="font-size: 0.82rem; padding: 6px 14px;">
+                Tomar pausa libre anticipada
+              </button>
+            </div>
+
+            <div class="game-center-header">
+              <div class="game-tabs">
+                <button type="button" class="game-tab-btn active" data-game="chess">♟️ Ajedrez</button>
+                <button type="button" class="game-tab-btn" data-game="sudoku">🔢 Sudoku</button>
+                <button type="button" class="game-tab-btn" data-game="2048">🟩 2048</button>
+                <button type="button" class="game-tab-btn" data-game="checkers">⚪ Damas</button>
+                <button type="button" class="game-tab-btn" data-game="memory">✨ Memoria</button>
+                <button type="button" class="game-tab-btn" data-game="tictactoe">❌ Tres en Raya</button>
+              </div>
+            </div>
+
+            <!-- Game Panels -->
+            <!-- 1. CHESS PANEL -->
+            <div class="game-content-panel active" id="gamePanel-chess">
+              <div class="chess-wrapper">
+                <div class="chess-controls">
+                  <span id="chessStatus" style="font-weight: 700; color: var(--dp-cyan);">Turno: Blancas</span>
+                  <select id="chessModeSelect" class="form-select" style="width: auto; padding: 4px 8px; font-size: 0.85rem;">
+                    <option value="ai">Modo: Contra IA</option>
+                    <option value="pvp">Modo: 2 Jugadores</option>
+                  </select>
+                  <button type="button" class="btn btn-secondary" id="chessResetBtn" style="padding: 4px 12px; font-size: 0.82rem;">Reiniciar Tablero</button>
+                </div>
+                <div class="chess-board" id="chessBoardEl"></div>
+              </div>
+            </div>
+
+            <!-- 2. SUDOKU PANEL -->
+            <div class="game-content-panel" id="gamePanel-sudoku">
+              <div class="sudoku-wrapper">
+                <div style="display: flex; gap: 12px; align-items: center; justify-content: space-between; width: 100%; max-width: 360px;">
+                  <span id="sudokuStatus" style="font-size: 0.85rem; color: var(--dp-text-secondary);">Selecciona una celda y digita un número</span>
+                  <button type="button" class="btn btn-secondary" id="sudokuNewBtn" style="padding: 4px 10px; font-size: 0.82rem;">Nuevo</button>
+                </div>
+                <div class="sudoku-grid" id="sudokuGridEl"></div>
+                <div class="sudoku-keypad" id="sudokuKeypad"></div>
+              </div>
+            </div>
+
+            <!-- 3. 2048 PANEL -->
+            <div class="game-content-panel" id="gamePanel-2048">
+              <div class="game2048-wrapper">
+                <div class="game2048-header">
+                  <div>
+                    <span style="font-size: 0.75rem; color: var(--dp-text-muted);">Puntuación</span>
+                    <div id="score2048Val" style="font-size: 1.2rem; font-weight: 800; color: #fff;">0</div>
+                  </div>
+                  <div>
+                    <span style="font-size: 0.75rem; color: var(--dp-text-muted);">Mejor Récord</span>
+                    <div id="best2048Val" style="font-size: 1.2rem; font-weight: 800; color: var(--dp-cyan);">0</div>
+                  </div>
+                  <button type="button" class="btn btn-secondary" id="restart2048Btn" style="padding: 4px 10px; font-size: 0.82rem;">Reiniciar</button>
+                </div>
+                <div class="game2048-board" id="board2048El"></div>
+                <span style="font-size: 0.8rem; color: var(--dp-text-muted);">Usa las flechas del teclado o las teclas W, A, S, D para deslizar las fichas.</span>
+              </div>
+            </div>
+
+            <!-- 4. CHECKERS PANEL -->
+            <div class="game-content-panel" id="gamePanel-checkers">
+              <div class="checkers-wrapper">
+                <div style="display: flex; gap: 12px; align-items: center;">
+                  <span id="checkersStatus" style="font-weight: 700; color: #ef4444;">Turno: Rojas</span>
+                  <button type="button" class="btn btn-secondary" id="checkersResetBtn" style="padding: 4px 10px; font-size: 0.82rem;">Reiniciar</button>
+                </div>
+                <div class="checkers-board" id="checkersBoardEl"></div>
+              </div>
+            </div>
+
+            <!-- 5. MEMORY PANEL -->
+            <div class="game-content-panel" id="gamePanel-memory">
+              <div class="memory-wrapper">
+                <div style="display: flex; gap: 16px; align-items: center;">
+                  <span id="memoryMovesVal" style="font-weight: 700; color: var(--dp-cyan);">Movimientos: 0</span>
+                  <button type="button" class="btn btn-secondary" id="memoryResetBtn" style="padding: 4px 10px; font-size: 0.82rem;">Reiniciar</button>
+                </div>
+                <div class="memory-grid" id="memoryGridEl"></div>
+              </div>
+            </div>
+
+            <!-- 6. TIC-TAC-TOE PANEL -->
+            <div class="game-content-panel" id="gamePanel-tictactoe">
+              <div class="tictactoe-wrapper">
+                <div style="display: flex; gap: 16px; align-items: center;">
+                  <span id="tttStatus" style="font-weight: 700; color: var(--dp-cyan);">Tu turno (X)</span>
+                  <button type="button" class="btn btn-secondary" id="tttResetBtn" style="padding: 4px 10px; font-size: 0.82rem;">Reiniciar</button>
+                </div>
+                <div class="tictactoe-grid" id="tttGridEl"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             16. FLASHCARDS INTELIGENTES (#flashcards-section)
+             ================================================================== -->
+        <section id="flashcards-section" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, #06b6d4, #3b82f6); color: #fff;">🧠</div>
+              <div>
+                <h2 class="section-title">Flashcards Inteligentes</h2>
+                <p class="section-subtitle">Tarjetas de estudio interactivas con repetición espaciada y animación 3D.</p>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary" id="openNewFlashcardModalBtn">
+              <span>+</span> <span>Nueva Flashcard</span>
+            </button>
+          </div>
+
+          <div class="flashcards-container">
+            <div style="display: flex; justify-content: space-between; width: 100%; max-width: 520px; font-size: 0.88rem; color: var(--dp-text-secondary);">
+              <span id="flashcardCourseTag">Matemática • Cálculo</span>
+              <span id="flashcardCounterDisplay">1 / 4</span>
+            </div>
+
+            <div class="flashcard-3d-scene">
+              <div class="flashcard-inner" id="flashcardInner">
+                <div class="flashcard-face flashcard-front">
+                  <span style="font-size: 0.75rem; color: var(--dp-cyan); font-weight: 800; text-transform: uppercase;">PREGUNTA / CONCEPTO</span>
+                  <div style="font-size: 1.25rem; font-weight: 700; color: #fff; text-align: center; margin: auto;" id="flashcardQuestion">
+                    ¿Cuál es la derivada de f(x) = ln(x)?
+                  </div>
+                  <span style="font-size: 0.75rem; color: var(--dp-text-muted); text-align: center;">Haz clic para voltear la tarjeta 🔄</span>
+                </div>
+
+                <div class="flashcard-face flashcard-back">
+                  <span style="font-size: 0.75rem; color: var(--dp-purple); font-weight: 800; text-transform: uppercase;">RESPUESTA CORRECTA</span>
+                  <div style="font-size: 1.15rem; color: #f8fafc; text-align: center; margin: auto;" id="flashcardAnswer">
+                    f'(x) = 1 / x
+                  </div>
+                  <span style="font-size: 0.75rem; color: var(--dp-text-muted); text-align: center;">Haz clic para volver a voltear 🔄</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flashcard-actions">
+              <button type="button" class="btn btn-secondary" id="fcPrevBtn">◀ Anterior</button>
+              <button type="button" class="btn btn-secondary" id="fcHardBtn" style="color: #ef4444; border-color: rgba(239, 68, 68, 0.3);">Difícil ❌</button>
+              <button type="button" class="btn btn-secondary" id="fcEasyBtn" style="color: #10b981; border-color: rgba(16, 185, 129, 0.3);">Fácil ✓</button>
+              <button type="button" class="btn btn-secondary" id="fcNextBtn">Siguiente ▶</button>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             17. DOCUMENT INTELLIGENCE (#document-intelligence)
+             ================================================================== -->
+        <section id="document-intelligence" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, #10b981, #06b6d4); color: #fff;">📑</div>
+              <div>
+                <h2 class="section-title">Document Intelligence</h2>
+                <p class="section-subtitle">Importa sílabos, fotos de pizarra o PDFs para extraer cursos, tareas y fechas automáticamente.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 24px;">
+            <div class="doc-dropzone" id="docDropzone">
+              <input type="file" id="docFileInput" accept=".pdf,.png,.jpg,.jpeg" style="display: none;">
+              <div style="font-size: 2.8rem; margin-bottom: 12px;">📁</div>
+              <h3 style="font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 6px;">
+                Arrastra y suelta tu documento aquí o haz clic para explorar
+              </h3>
+              <p style="font-size: 0.85rem; color: var(--dp-text-secondary); margin: 0;">
+                Formatos compatibles: PDF, JPG, PNG (Máximo 10 MB). Privacidad garantizada sin almacenamiento binario permanente.
+              </p>
+            </div>
+
+            <div id="docProcessingStatus" style="display: none; margin-top: 16px; font-size: 0.9rem; color: var(--dp-cyan);"></div>
+
+            <div id="docResultsContainer" style="display: none; margin-top: 20px;">
+              <h4 style="color: #fff; margin-bottom: 12px;">Actividades Detectadas en el Documento:</h4>
+              <table class="doc-preview-table">
+                <thead>
+                  <tr>
+                    <th>Tipo</th>
+                    <th>Título Detectado</th>
+                    <th>Curso</th>
+                    <th>Fecha Estimada</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="docResultsTableBody">
+                  <!-- Dynamically populated -->
+                </tbody>
+              </table>
+
+              <div style="margin-top: 16px; display: flex; justify-content: flex-end;">
+                <button type="button" class="btn btn-primary" id="docConfirmAllBtn">
+                  ✓ Confirmar e Integrar Todas a la Agenda
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             18. FOCUS ROOM (#focus-room-section)
+             ================================================================== -->
+        <section id="focus-room-section" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, #6366f1, #a855f7); color: #fff;">🎧</div>
+              <div>
+                <h2 class="section-title">Focus Room</h2>
+                <p class="section-subtitle">Habitación virtual de inmersión con audio sintetizado multicanal y modos ambientales.</p>
+              </div>
+            </div>
+            <button type="button" class="btn btn-secondary" id="focusFullscreenBtn">
+              ⛶ Pantalla Completa
+            </button>
+          </div>
+
+          <div class="focus-room-container" id="focusRoomSection">
+            <div class="focus-room-presets">
+              <div class="focus-preset-card active" data-preset="biblioteca">
+                <span style="font-size: 1.5rem;">📚</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Biblioteca</div>
+              </div>
+              <div class="focus-preset-card" data-preset="lluvia">
+                <span style="font-size: 1.5rem;">🌧️</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Lluvia</div>
+              </div>
+              <div class="focus-preset-card" data-preset="bosque">
+                <span style="font-size: 1.5rem;">🌲</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Bosque</div>
+              </div>
+              <div class="focus-preset-card" data-preset="cafeteria">
+                <span style="font-size: 1.5rem;">☕</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Cafetería</div>
+              </div>
+              <div class="focus-preset-card" data-preset="noche">
+                <span style="font-size: 1.5rem;">🌌</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Noche</div>
+              </div>
+              <div class="focus-preset-card" data-preset="minimalista">
+                <span style="font-size: 1.5rem;">🧘</span>
+                <div style="font-size: 0.82rem; font-weight: 700; color: #fff; margin-top: 6px;">Zen</div>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+              <div>
+                <span style="font-size: 0.82rem; color: var(--dp-text-muted);">Ambiente Activo:</span>
+                <h3 id="focusActivePresetTitle" style="color: var(--dp-cyan); margin: 2px 0 0;">Biblioteca Silenciosa</h3>
+              </div>
+              <button type="button" class="btn btn-primary" id="focusAudioToggleBtn">
+                🔊 Activar Sonido
+              </button>
+            </div>
+
+            <!-- Mixer Sliders -->
+            <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--dp-border); border-radius: 16px; padding: 18px;">
+              <div class="ambient-slider-group">
+                <span style="width: 140px; font-size: 0.85rem; color: #fff;">🌧️ Lluvia Relajante:</span>
+                <input type="range" id="sliderRain" min="0" max="100" value="20">
+              </div>
+              <div class="ambient-slider-group">
+                <span style="width: 140px; font-size: 0.85rem; color: #fff;">🧠 Ondas Alfa (10Hz):</span>
+                <input type="range" id="sliderWave" min="0" max="100" value="40">
+              </div>
+              <div class="ambient-slider-group">
+                <span style="width: 140px; font-size: 0.85rem; color: #fff;">☕ Ruido de Fondo:</span>
+                <input type="range" id="sliderCafe" min="0" max="100" value="10">
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- ==================================================================
+             19. EXAM MODE (#exam-mode-section)
+             ================================================================== -->
+        <section id="exam-mode-section" class="section-container">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <div class="section-icon-badge" style="background: linear-gradient(135deg, #f59e0b, #ef4444); color: #fff;">🎯</div>
+              <div>
+                <h2 class="section-title">Exam Mode</h2>
+                <p class="section-subtitle">Entorno dedicado para preparar evaluaciones con simulacros y plan de repaso.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="padding: 24px;">
+            <div style="display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; border-bottom: 1px solid var(--dp-border); padding-bottom: 16px; margin-bottom: 20px;">
+              <div>
+                <label class="form-label" for="examModeCourseSelect">Seleccionar Examen a Preparar:</label>
+                <select id="examModeCourseSelect" class="form-select" style="min-width: 220px;">
+                  <option value="Matemática">Matemática (Cálculo)</option>
+                  <option value="Comunicación">Comunicación (Redacción APA)</option>
+                  <option value="Ciencia y Tecnología">Ciencia y Tecnología (Física)</option>
+                </select>
+              </div>
+              <span class="badge-pill-item unlocked" id="examModeCountdownBadge">⏳ Faltan 3 días para la evaluación</span>
+            </div>
+
+            <h3 id="examModeDetailTitle" style="color: #fff; margin-bottom: 12px;">Preparación para Examen: Matemática</h3>
+
+            <div style="margin-bottom: 20px;">
+              <h4 style="font-size: 0.95rem; color: var(--dp-text-secondary); margin-bottom: 8px;">Temario de Evaluación:</h4>
+              <div id="examTopicsChecklist">
+                <!-- Checkboxes populated dynamically -->
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 12px; margin-bottom: 20px;">
+              <button type="button" class="btn btn-primary" id="startMockExamBtn">
+                📝 Iniciar Simulacro de Examen
+              </button>
+            </div>
+
+            <div id="mockExamQuestionsContainer"></div>
+            <div id="mockExamResultBanner" style="display: none; margin-top: 16px; padding: 18px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--dp-border);"></div>
+          </div>
+        </section>
+
+
+        <!-- ------------------------------------------------------------------
+             FOOTER
+             ------------------------------------------------------------------ -->
+        <footer class="app-footer">
+          <div class="footer-brand">
+            ✨ StudentFlow — Tu Agenda Estudiantil Definitiva
+          </div>
+          <div>
+            Hecho para estudiantes organizados • HTML5 • CSS3 • JavaScript Vanilla
+          </div>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING BACK TO TOP BUTTON
+       ====================================================================== -->
+  <button id="backToTopBtn" class="back-to-top-btn" title="Volver al inicio" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+    ↑
+  </button>
+
+  <!-- ======================================================================
+       STUDENTFLOW AI — FLOATING TRIGGER & CHAT WINDOW
+       ====================================================================== -->
+  <button type="button" class="ai-floating-trigger" id="aiFloatingTrigger" title="Abrir Asistente StudentFlow AI" aria-label="Abrir Asistente StudentFlow AI">
+    🤖
+  </button>
+
+  <div class="ai-chat-window" id="aiChatWindow">
+    <div class="ai-chat-header">
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <span style="font-size: 1.2rem;">✨</span>
+        <span style="font-weight: 700; color: #fff;">StudentFlow AI</span>
+      </div>
+      <button type="button" class="modal-close-btn" id="aiChatCloseBtn" aria-label="Cerrar chat">✕</button>
+    </div>
+    <div class="ai-chat-body" id="aiChatBody">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="ai-chat-footer">
+      <input type="text" class="ai-chat-input" id="aiChatInput" placeholder="Escribe aquí... (ej: 'Tengo examen el viernes')" autocomplete="off">
+      <button type="button" class="btn btn-primary" id="aiChatSendBtn" style="padding: 8px 14px; font-size: 0.85rem;">
+        ➤
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       TOAST NOTIFICATIONS CONTAINER
+       ====================================================================== -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- ======================================================================
+       MODALS SYSTEM
+       ====================================================================== -->
+
+  <!-- 1. TASK MODAL (Create / Edit) -->
+  <div class="modal-overlay" id="taskModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="taskModalTitle">Nueva Tarea</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('taskModal')" aria-label="Cerrar modal">✕</button>
+      </div>
+      <form id="taskForm" onsubmit="StudentFlow.submitTaskForm(event)">
+        <input type="hidden" id="taskIdInput">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="taskTitleInput">Título de la Tarea: *</label>
+            <input type="text" id="taskTitleInput" class="form-input" placeholder="Ej: Resolver ejercicios de trigonometría" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="taskCourseSelect">Curso: *</label>
+            <select id="taskCourseSelect" class="form-select" required>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="taskDueDate">Fecha de entrega: *</label>
+              <input type="date" id="taskDueDate" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="taskDueTime">Hora límite:</label>
+              <input type="time" id="taskDueTime" class="form-input">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="taskPrioritySelect">Prioridad:</label>
+            <select id="taskPrioritySelect" class="form-select">
+              <option value="high">🔴 Alta (Urgente)</option>
+              <option value="medium" selected>🟡 Media</option>
+              <option value="low">🟢 Baja</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('taskModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Tarea</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 2. EXAM MODAL (Create / Edit) -->
+  <div class="modal-overlay" id="examModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="examModalTitle">Nuevo Examen</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('examModal')">✕</button>
+      </div>
+      <form id="examForm" onsubmit="StudentFlow.submitExamForm(event)">
+        <input type="hidden" id="examIdInput">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="examCourseSelect">Curso: *</label>
+            <select id="examCourseSelect" class="form-select" required>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="examTopicInput">Tema / Nombre del Examen: *</label>
+            <input type="text" id="examTopicInput" class="form-input" placeholder="Ej: Examen Parcial de Álgebra" required>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="examDateInput">Fecha del Examen: *</label>
+              <input type="date" id="examDateInput" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="examTimeInput">Hora:</label>
+              <input type="time" id="examTimeInput" class="form-input">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="examDescInput">Temas a evaluar / Notas adicionales:</label>
+            <textarea id="examDescInput" class="form-textarea" placeholder="Capítulos, fórmulas permitidas, aula..."></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('examModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Examen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. COURSE MODAL (Create / Edit) -->
+  <div class="modal-overlay" id="courseModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="courseModalTitle">Nuevo Curso</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('courseModal')">✕</button>
+      </div>
+      <form id="courseForm" onsubmit="StudentFlow.submitCourseForm(event)">
+        <input type="hidden" id="courseIdInput">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="courseNameInput">Nombre del Curso: *</label>
+            <input type="text" id="courseNameInput" class="form-input" placeholder="Ej: Física Cuántica" required>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="courseTeacherInput">Profesor / Docente:</label>
+              <input type="text" id="courseTeacherInput" class="form-input" placeholder="Prof. Nombre">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="courseClassroomInput">Aula / Laboratorio:</label>
+              <input type="text" id="courseClassroomInput" class="form-input" placeholder="Aula 302">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="courseScheduleInput">Horario habitual:</label>
+            <input type="text" id="courseScheduleInput" class="form-input" placeholder="Ej: Lun y Mié 08:00 - 09:30">
+          </div>
+          <div style="display: grid; grid-template-columns: 100px 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="courseIconInput">Icono / Emoji:</label>
+              <input type="text" id="courseIconInput" class="form-input" value="📚" style="text-align: center; font-size: 1.2rem;">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="courseColorInput">Color distintivo:</label>
+              <input type="color" id="courseColorInput" class="form-input" value="#6366f1" style="height: 42px; padding: 2px;">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="courseDescInput">Descripción del curso:</label>
+            <textarea id="courseDescInput" class="form-textarea" placeholder="Resumen del contenido y objetivos..."></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('courseModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Curso</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. COURSE DETAIL VIEW MODAL (Rich study space) -->
+  <div class="modal-overlay" id="courseDetailModal">
+    <div class="modal-box" style="max-width: 680px;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="detailCourseTitle">Detalle del Curso</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('courseDetailModal')">✕</button>
+      </div>
+      <div class="modal-body" style="gap: 20px;">
+        <!-- Course Fast Info Row -->
+        <div style="background: var(--bg-input); padding: 14px 18px; border-radius: var(--radius-md); display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; font-size: 0.84rem;">
+          <div><strong>Docente:</strong> <span id="detailCourseTeacher">—</span></div>
+          <div><strong>Aula:</strong> <span id="detailCourseClassroom">—</span></div>
+          <div><strong>Horario:</strong> <span id="detailCourseSchedule">—</span></div>
+        </div>
+
+        <div>
+          <p id="detailCourseDesc" style="font-size: 0.88rem; color: var(--text-secondary);"></p>
+        </div>
+
+        <!-- Linked Metrics -->
+        <div style="display: flex; gap: 12px; font-size: 0.8rem; font-weight: 700;">
+          <span style="background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: var(--radius-full);">
+            📋 <span id="detailCourseTasksCount">0</span> Tareas vinculadas
+          </span>
+          <span style="background: var(--coral-light); color: var(--coral); padding: 4px 12px; border-radius: var(--radius-full);">
+            🧪 <span id="detailCourseExamsCount">0</span> Exámenes programados
+          </span>
+          <span style="background: var(--mint-light); color: var(--mint); padding: 4px 12px; border-radius: var(--radius-full);">
+            📊 <span id="detailCourseGradesCount">0</span> Notas registradas
+          </span>
+        </div>
+
+        <!-- Custom Personal Study Space (Autosaved) -->
+        <div style="border-top: 1px solid var(--border-color); padding-top: 16px; display: flex; flex-direction: column; gap: 14px;">
+          <h4 style="font-size: 1rem; font-weight: 800; color: var(--text-primary);">
+            📝 Mi Espacio de Apuntes & Personalización
+          </h4>
+
+          <div class="form-group">
+            <label class="form-label" for="detailWhatLearning">¿Qué estoy aprendiendo en este curso?</label>
+            <input type="text" id="detailWhatLearning" class="form-input" placeholder="Ej: Derivadas, optimización y límites">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="detailKeyTopics">Temas importantes / Ejes principales:</label>
+            <input type="text" id="detailKeyTopics" class="form-input" placeholder="Ej: Regla de la cadena, integrales por partes">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="detailNotes">Apuntes generales del estudiante:</label>
+            <textarea id="detailNotes" class="form-textarea" style="min-height: 110px;" placeholder="Escribe tus ideas, recordatorios de tareas, observaciones del profesor..."></textarea>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="detailGoals">Metas para este curso:</label>
+              <input type="text" id="detailGoals" class="form-input" placeholder="Ej: Calificación de 18 o más">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="detailObservations">Observaciones:</label>
+              <input type="text" id="detailObservations" class="form-input" placeholder="Ej: Puntualidad, libro guía...">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('courseDetailModal')">Cerrar</button>
+        <button type="button" class="btn btn-primary" onclick="StudentFlow.saveCourseDetailNotes()">💾 Guardar Información</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. SCHEDULE MODAL (Create Class) -->
+  <div class="modal-overlay" id="scheduleModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">Agregar Clase al Horario</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('scheduleModal')">✕</button>
+      </div>
+      <form id="scheduleForm" onsubmit="StudentFlow.submitScheduleForm(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="scheduleDaySelect">Día de la semana: *</label>
+            <select id="scheduleDaySelect" class="form-select" required>
+              <option value="Lunes">Lunes</option>
+              <option value="Martes">Martes</option>
+              <option value="Miércoles">Miércoles</option>
+              <option value="Jueves">Jueves</option>
+              <option value="Viernes">Viernes</option>
+              <option value="Sábado">Sábado</option>
+              <option value="Domingo">Domingo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="scheduleCourseSelect">Curso: *</label>
+            <select id="scheduleCourseSelect" class="form-select" required>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="scheduleStartTime">Hora de inicio: *</label>
+              <input type="time" id="scheduleStartTime" class="form-input" value="08:00" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="scheduleEndTime">Hora de fin: *</label>
+              <input type="time" id="scheduleEndTime" class="form-input" value="09:30" required>
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="scheduleClassroom">Aula / Espacio:</label>
+              <input type="text" id="scheduleClassroom" class="form-input" placeholder="Aula 201">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="scheduleTeacher">Docente:</label>
+              <input type="text" id="scheduleTeacher" class="form-input" placeholder="Prof. Nombre">
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('scheduleModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Agregar al Horario</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. NOTE MODAL (Create / Edit) -->
+  <div class="modal-overlay" id="noteModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="noteModalTitle">Nueva Nota Rápida</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('noteModal')">✕</button>
+      </div>
+      <form id="noteForm" onsubmit="StudentFlow.submitNoteForm(event)">
+        <input type="hidden" id="noteIdInput">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="noteTitleInput">Título de la nota: *</label>
+            <input type="text" id="noteTitleInput" class="form-input" placeholder="Ej: Ideas para exposición grupal" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="noteCourseSelect">Curso relacionado:</label>
+            <select id="noteCourseSelect" class="form-select">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="noteContentInput">Contenido de la nota: *</label>
+            <textarea id="noteContentInput" class="form-textarea" style="min-height: 120px;" placeholder="Escribe aquí tus ideas, fórmulas, links, recordatorios..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="noteColorInput">Color del post-it:</label>
+            <select id="noteColorInput" class="form-select">
+              <option value="#fef08a" selected>🟡 Amarillo suave</option>
+              <option value="#fed7aa">🟠 Melocotón suave</option>
+              <option value="#bbf7d0">🟢 Verde menta pastel</option>
+              <option value="#bae6fd">🔵 Azul cielo pastel</option>
+              <option value="#e9d5ff">🟣 Lavanda pastel</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('noteModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Nota</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 7. SUMMARY MODAL (Create / Edit) -->
+  <div class="modal-overlay" id="summaryModal">
+    <div class="modal-box" style="max-width: 600px;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="summaryModalTitle">Nuevo Resumen de Clase</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('summaryModal')">✕</button>
+      </div>
+      <form id="summaryForm" onsubmit="StudentFlow.submitSummaryForm(event)">
+        <input type="hidden" id="summaryIdInput">
+        <div class="modal-body">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="summaryCourseSelect">Curso: *</label>
+              <select id="summaryCourseSelect" class="form-select" required>
+                <!-- Populated dynamically -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="summaryDateInput">Fecha: *</label>
+              <input type="date" id="summaryDateInput" class="form-input" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="summaryTopicInput">Tema de la Clase: *</label>
+            <input type="text" id="summaryTopicInput" class="form-input" placeholder="Ej: Leyes de Newton y Dinámica" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="summaryTextInput">Resumen / Síntesis: *</label>
+            <textarea id="summaryTextInput" class="form-textarea" placeholder="Qué explicó el profesor, conclusiones..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="summaryConceptsInput">Conceptos Importantes:</label>
+            <input type="text" id="summaryConceptsInput" class="form-input" placeholder="Fuerza, masa, inercia, aceleración">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="summaryFormulasInput">Fórmulas / Apuntes clave:</label>
+            <input type="text" id="summaryFormulasInput" class="form-input" placeholder="F = m * a; W = m * g">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="summaryTasksInput">Tareas relacionadas derivadas de la clase:</label>
+            <input type="text" id="summaryTasksInput" class="form-input" placeholder="Resolver guía de 5 problemas">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('summaryModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Resumen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 8. GRADE MODAL (Add Grade) -->
+  <div class="modal-overlay" id="gradeModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">Registrar Calificación</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('gradeModal')">✕</button>
+      </div>
+      <form id="gradeForm" onsubmit="StudentFlow.submitGradeForm(event)">
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="gradeCourseSelect">Curso: *</label>
+            <select id="gradeCourseSelect" class="form-select" required>
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="gradeActivityInput">Actividad Evaluada: *</label>
+            <input type="text" id="gradeActivityInput" class="form-input" placeholder="Ej: Práctica Calificada 02, Examen Parcial" required>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="gradeScoreInput">Nota obtenida (0 a 20): *</label>
+              <input type="number" id="gradeScoreInput" class="form-input" min="0" max="20" step="0.1" placeholder="18" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="gradeDateInput">Fecha: *</label>
+              <input type="date" id="gradeDateInput" class="form-input" required>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('gradeModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Registrar Nota</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 9. FLASHCARD MODAL (Create Flashcard) -->
+  <div class="modal-overlay" id="flashcardModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">Nueva Flashcard</h3>
+        <button class="modal-close-btn" onclick="StudentFlow.closeModal('flashcardModal')">✕</button>
+      </div>
+      <form id="flashcardForm">
+        <div class="modal-body">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+            <div class="form-group">
+              <label class="form-label" for="fcCourseInput">Curso: *</label>
+              <input type="text" id="fcCourseInput" class="form-input" placeholder="Ej: Matemática, Inglés" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="fcTopicInput">Tema:</label>
+              <input type="text" id="fcTopicInput" class="form-input" placeholder="Ej: Derivadas, Vocabulario">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fcQuestionInput">Pregunta o Concepto (Anverso): *</label>
+            <textarea id="fcQuestionInput" class="form-input" rows="3" placeholder="Escribe la pregunta o concepto a memorizar..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fcAnswerInput">Respuesta o Definición (Reverso): *</label>
+            <textarea id="fcAnswerInput" class="form-input" rows="3" placeholder="Escribe la respuesta correcta o fórmula..." required></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="StudentFlow.closeModal('flashcardModal')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Flashcard</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules (StudentFlow 2.0 Core & Extensions) -->
+  <script src="js/modules/landing.js"></script>
+  <script src="js/core/security.js"></script>
+  <script src="js/core/gamification.js"></script>
+  <script src="js/games/game-center.js"></script>
+  <script src="js/modules/ai-assistant.js"></script>
+  <script src="js/modules/flashcards.js"></script>
+  <script src="js/modules/document-intelligence.js"></script>
+  <script src="js/modules/focus-room.js"></script>
+  <script src="js/modules/exam-mode.js"></script>
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>

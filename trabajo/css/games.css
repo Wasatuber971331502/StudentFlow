@@ -1,0 +1,407 @@
+/* ==========================================================================
+   STUDENTFLOW 2.0 — Brain Breaks: Game Center Styles
+   Chess, Sudoku, 2048, Checkers, Memory, Tic-Tac-Toe & Pomodoro Integration
+   ========================================================================== */
+
+.game-center-container {
+  background: var(--dp-bg-card);
+  border: 1px solid var(--dp-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--dp-shadow-elevated);
+  backdrop-filter: blur(20px);
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.game-center-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-bottom: 1px solid var(--dp-border);
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+}
+
+.game-tabs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.game-tab-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--dp-border);
+  color: var(--dp-text-secondary);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.game-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-color: var(--dp-purple);
+}
+
+.game-tab-btn.active {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.25), rgba(6, 182, 212, 0.2));
+  border-color: var(--dp-cyan);
+  color: #fff;
+  box-shadow: 0 0 16px var(--dp-cyan-glow);
+}
+
+.game-content-panel {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.game-content-panel.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Pomodoro Lock Overlay */
+.game-pomodoro-lock {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(14, 20, 36, 0.9);
+  border: 1px dashed var(--dp-purple);
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.game-pomodoro-lock.unlocked {
+  display: none;
+}
+
+/* ==========================================================================
+   1. CHESS STYLES
+   ========================================================================== */
+.chess-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.chess-board {
+  display: grid;
+  grid-template-columns: repeat(8, 48px);
+  grid-template-rows: repeat(8, 48px);
+  border: 3px solid #334155;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  user-select: none;
+}
+
+.chess-cell {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.9rem;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.15s ease;
+}
+
+.chess-cell.light { background-color: #cbd5e1; color: #0f172a; }
+.chess-cell.dark { background-color: #475569; color: #0f172a; }
+
+.chess-cell.selected {
+  background-color: #fde047 !important;
+}
+
+.chess-cell.valid-move::after {
+  content: '';
+  width: 14px;
+  height: 14px;
+  background: #10b981;
+  border-radius: 50%;
+  opacity: 0.8;
+  box-shadow: 0 0 8px #10b981;
+}
+
+.chess-cell.valid-capture {
+  background-color: #ef4444 !important;
+}
+
+.chess-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   2. SUDOKU STYLES
+   ========================================================================== */
+.sudoku-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.sudoku-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 38px);
+  grid-template-rows: repeat(9, 38px);
+  border: 3px solid #6366f1;
+  border-radius: 8px;
+  background: #0f172a;
+}
+
+.sudoku-cell {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+  color: #f8fafc;
+  user-select: none;
+}
+
+.sudoku-cell.initial { color: var(--dp-cyan); font-weight: 800; cursor: default; }
+.sudoku-cell.selected { background: rgba(99, 102, 241, 0.4); outline: 2px solid var(--dp-purple); }
+.sudoku-cell.highlight { background: rgba(99, 102, 241, 0.15); }
+.sudoku-cell.error { color: #ef4444; background: rgba(239, 68, 68, 0.2); }
+
+.sudoku-cell:nth-child(3n) { border-right: 2px solid #6366f1; }
+.sudoku-cell:nth-child(n+19):nth-child(-n+27),
+.sudoku-cell:nth-child(n+46):nth-child(-n+54) { border-bottom: 2px solid #6366f1; }
+
+.sudoku-keypad {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sudoku-key-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--dp-border);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.sudoku-key-btn:hover {
+  background: var(--dp-purple);
+}
+
+/* ==========================================================================
+   3. 2048 STYLES
+   ========================================================================== */
+.game2048-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.game2048-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 320px;
+}
+
+.game2048-board {
+  width: 320px;
+  height: 320px;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 10px;
+  position: relative;
+  touch-action: none;
+}
+
+.game2048-tile {
+  background: #334155;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f8fafc;
+  transition: all 0.15s ease-in-out;
+}
+
+.game2048-tile[data-val="2"] { background: #0f766e; color: #fff; }
+.game2048-tile[data-val="4"] { background: #0d9488; color: #fff; }
+.game2048-tile[data-val="8"] { background: #0284c7; color: #fff; }
+.game2048-tile[data-val="16"] { background: #2563eb; color: #fff; }
+.game2048-tile[data-val="32"] { background: #7c3aed; color: #fff; }
+.game2048-tile[data-val="64"] { background: #9333ea; color: #fff; }
+.game2048-tile[data-val="128"] { background: #c026d3; color: #fff; font-size: 1.3rem; }
+.game2048-tile[data-val="256"] { background: #db2777; color: #fff; font-size: 1.3rem; }
+.game2048-tile[data-val="512"] { background: #e11d48; color: #fff; font-size: 1.3rem; }
+.game2048-tile[data-val="1024"] { background: #f59e0b; color: #000; font-size: 1.1rem; }
+.game2048-tile[data-val="2048"] { background: #10b981; color: #000; font-size: 1.1rem; box-shadow: 0 0 20px #10b981; }
+
+/* ==========================================================================
+   4. CHECKERS (DAMAS) STYLES
+   ========================================================================== */
+.checkers-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.checkers-board {
+  display: grid;
+  grid-template-columns: repeat(8, 44px);
+  grid-template-rows: repeat(8, 44px);
+  border: 3px solid #334155;
+  border-radius: 8px;
+}
+
+.checkers-cell {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.checkers-cell.light { background: #e2e8f0; }
+.checkers-cell.dark { background: #1e293b; }
+.checkers-cell.selected { background: #fde047 !important; }
+.checkers-cell.valid-move { background: #059669 !important; }
+
+.checkers-piece {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.checkers-piece.red { background: linear-gradient(135deg, #ef4444, #991b1b); color: #fff; }
+.checkers-piece.black { background: linear-gradient(135deg, #38bdf8, #0369a1); color: #fff; }
+
+/* ==========================================================================
+   5. MEMORY GAME STYLES
+   ========================================================================== */
+.memory-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 65px);
+  grid-template-rows: repeat(4, 65px);
+  gap: 10px;
+}
+
+.memory-card {
+  width: 65px;
+  height: 65px;
+  border-radius: 12px;
+  background: #1e293b;
+  border: 1px solid var(--dp-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.memory-card.hidden-card {
+  background: linear-gradient(135deg, #334155, #1e293b);
+  color: transparent;
+}
+
+.memory-card.hidden-card::after {
+  content: '✨';
+  color: var(--dp-cyan);
+  font-size: 1.2rem;
+}
+
+.memory-card.matched {
+  background: rgba(16, 185, 129, 0.25);
+  border-color: #10b981;
+  pointer-events: none;
+  transform: scale(0.96);
+}
+
+/* ==========================================================================
+   6. TIC-TAC-TOE STYLES
+   ========================================================================== */
+.tictactoe-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.tictactoe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 85px);
+  grid-template-rows: repeat(3, 85px);
+  gap: 8px;
+}
+
+.tictactoe-cell {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--dp-border);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tictactoe-cell:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--dp-purple);
+}
+
+.tictactoe-cell[data-symbol="X"] { color: var(--dp-cyan); text-shadow: 0 0 14px var(--dp-cyan-glow); }
+.tictactoe-cell[data-symbol="O"] { color: #ec4899; text-shadow: 0 0 14px rgba(236, 72, 153, 0.5); }
+

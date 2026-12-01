@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="bookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sfGrad)" />
+  <path d="M16 22C16 19.7909 17.7909 18 20 18H30C31.1046 18 32 18.8954 32 20V46C32 46 29.5 44 26 44H18C16.8954 44 16 43.1046 16 42V22Z" fill="url(#bookGrad)" opacity="0.95" />
+  <path d="M48 22C48 19.7909 46.2091 18 44 18H34C32.8954 18 32 18.8954 32 20V46C32 46 34.5 44 38 44H46C47.1046 44 48 43.1046 48 42V22Z" fill="url(#bookGrad)" />
+  <circle cx="32" cy="18" r="3" fill="#facc15" />
+  <path d="M22 26H28M22 32H28M36 26H42M36 32H42" stroke="#6366f1" stroke-width="2" stroke-linecap="round" />
+</svg>
